@@ -1,5 +1,3 @@
-# Environment Variables
-
 A list of every _[Environment Variables](https://en.wikipedia.org/wiki/Environment_variable)_ used in **FunnyCoffee**.
 
 | Name | Description | Default | Type |
